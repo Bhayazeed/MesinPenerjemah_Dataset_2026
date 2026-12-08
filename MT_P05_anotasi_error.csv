@@ -1,0 +1,116 @@
+No,Sistem,Kategori,Keparahan,Bagian,Catatan
+0,Baseline,Tidak diterjemahkan,minor,trackingnya,kata Inggris tertinggal; istilah baku: nomor resi
+0,Baseline,Salah arti,minor,tidak tiba,has not arrived = belum sampai
+0,Baseline,Gaya,minor,paketku … kau,kurang sopan untuk layanan pelanggan
+0,Fine-tuned,Gaya,minor,Paketku … Anda,campur gaya akrab dan sopan
+1,Baseline,Tidak diterjemahkan,minor,tracking,kata Inggris tertinggal; istilah baku: nomor resi
+1,Baseline,Tata bahasa & ejaan,minor,Dimana,ejaan baku: Di mana
+1,Fine-tuned,Tata bahasa & ejaan,minor,Dimana,ejaan baku: Di mana
+2,Baseline,Terminologi,minor,Nomor pelacak,istilah baku: nomor resi
+2,Baseline,Gaya,minor,kau … padaku,kurang sopan untuk layanan pelanggan
+2,Baseline,Tata bahasa & ejaan,minor,bukan valid,seharusnya: tidak valid
+2,Fine-tuned,Tata bahasa & ejaan,major,Anda memberi saya,"susunan kalimat rusak, makna jadi kabur"
+3,Baseline,Tata bahasa & ejaan,minor,pengiriman biaya,urutan kata terbalik
+3,Fine-tuned,Terminologi,minor,biaya ongkir,dobel; ongkir sudah berarti ongkos kirim
+4,Baseline,Terminologi,minor,Biaya pengiriman,istilah baku: ongkos kirim
+4,Baseline,Salah arti,minor,berat badan,badan tidak perlu; yang dimaksud berat paket
+4,Fine-tuned,Salah arti,minor,berat badan,badan tidak perlu; yang dimaksud berat paket
+5,Baseline,Salah arti,major,Perintah,"orders = pesanan, bukan perintah"
+5,Baseline,Salah arti,major,pelayaran gratis,"shipping = pengiriman, bukan pelayaran"
+5,Baseline,Tata bahasa & ejaan,minor,satu ratus,seharusnya: seratus
+5,Fine-tuned,Salah arti,major,Tertabrak,orders = pesanan
+5,Fine-tuned,Tata bahasa & ejaan,minor,diatas satu ratus,seharusnya: di atas seratus
+6,Baseline,Salah arti,major,pelayaran bebas,free shipping = gratis ongkir
+7,Baseline,Hilang/Tambahan,major,uang tunai,on delivery hilang; maknanya jadi bayar tunai biasa
+7,Fine-tuned,Terminologi,minor,uang tunai di tempat,istilah baku: bayar di tempat
+7,Fine-tuned,Tata bahasa & ejaan,minor,( COD),spasi setelah kurung buka
+8,Baseline,Tidak diterjemahkan,minor,Cash di pengiriman,"diterjemahkan kata per kata, bukan istilah COD"
+8,Fine-tuned,Tata bahasa & ejaan,minor,( COD),spasi setelah kurung buka
+9,Baseline,Salah arti,major,lemari,refund = pengembalian dana
+9,Baseline,Gaya,minor,Aku,kurang sopan untuk layanan pelanggan
+9,Fine-tuned,Gaya,minor,Aku,kurang sopan untuk layanan pelanggan
+10,Baseline,Salah arti,major,penutup,refund = pengembalian dana
+10,Baseline,Gaya,minor,aku … saya,campur aku dan saya
+10,Fine-tuned,Gaya,minor,aku … saya,campur aku dan saya
+11,Baseline,Salah arti,major,Kepang- ratanya,"kata rusak, makna hilang"
+11,Fine-tuned,Tidak diterjemahkan,minor,account,kata Inggris tertinggal; seharusnya rekening
+12,Baseline,Salah arti,major,atas,top up = mengisi saldo
+12,Baseline,Tata bahasa & ejaan,minor,membayar untuk,untuk tidak perlu
+12,Fine-tuned,Tidak diterjemahkan,major,top,"kata Inggris tertinggal, kalimat kehilangan kata kerja"
+14,Baseline,Salah arti,minor,Produksi,product = produk
+14,Baseline,Salah arti,major,keluar dari saham,out of stock = stok habis
+14,Baseline,Salah arti,major,diselip,restocked = diisi ulang
+14,Fine-tuned,Salah arti,major,istirahat,restocked = diisi ulang
+14,Fine-tuned,Tata bahasa & ejaan,minor,produk … habis dari stok,huruf kecil di awal; susunan janggal
+15,Baseline,Salah arti,major,saham,"stock = stok, bukan saham"
+15,Baseline,Gaya,minor,padaku,kurang sopan untuk layanan pelanggan
+15,Baseline,Tata bahasa & ejaan,minor,ketika,seharusnya: kapan
+15,Fine-tuned,Gaya,minor,padaku,kurang sopan untuk layanan pelanggan
+15,Fine-tuned,Tata bahasa & ejaan,minor,ketika,seharusnya: kapan
+16,Baseline,Salah arti,major,mobil belanja,shopping cart = keranjang belanja
+16,Baseline,Gaya,minor,Aku … saya,campur aku dan saya
+16,Fine-tuned,Gaya,minor,Aku … saya,campur aku dan saya
+17,Baseline,Salah arti,major,Ini,items = barang
+17,Baseline,Salah arti,major,mobil belanja,shopping cart = keranjang belanja
+17,Baseline,Tidak diterjemahkan,minor,di reserve,kata Inggris tertinggal
+17,Fine-tuned,Salah arti,major,Iniems,"kata rusak, makna hilang"
+17,Fine-tuned,Tidak diterjemahkan,minor,reserve,kata Inggris tertinggal
+19,Baseline,Tata bahasa & ejaan,minor,promku,kata terpotong
+19,Baseline,Salah arti,minor,tidak bekerja,does not work = tidak berlaku
+19,Baseline,Tata bahasa & ejaan,minor,diskon produk,seharusnya: produk yang sedang diskon
+19,Fine-tuned,Salah arti,minor,tidak bekerja,does not work = tidak berlaku
+19,Fine-tuned,Tata bahasa & ejaan,minor,diskon produk,seharusnya: produk yang sedang diskon
+20,Baseline,Salah arti,minor,memanggilku,called = menelepon
+20,Baseline,Tata bahasa & ejaan,minor,kurir,huruf kecil di awal kalimat
+20,Baseline,Gaya,minor,aku,kurang sopan untuk layanan pelanggan
+20,Fine-tuned,Gaya,minor,saya … aku,campur saya dan aku
+21,Baseline,Salah arti,minor,menyampaikan,deliver = mengantarkan
+21,Baseline,Tata bahasa & ejaan,minor,gantinya,instead diterjemahkan kaku; seharusnya: saja
+21,Fine-tuned,Tata bahasa & ejaan,minor,gantinya,instead diterjemahkan kaku; seharusnya: saja
+22,Baseline,Salah arti,major,perintahku,order = pesanan
+22,Baseline,Gaya,minor,Aku,kurang sopan untuk layanan pelanggan
+23,Baseline,Salah arti,major,Perintahku,order = pesanan
+23,Baseline,Salah arti,major,diselip,processed = diproses
+23,Fine-tuned,Salah arti,major,Perintah,order = pesanan
+23,Fine-tuned,Salah arti,major,ditembus,processed = diproses
+24,Baseline,Tata bahasa & ejaan,minor,penjual,huruf kecil di awal kalimat
+26,Baseline,Tidak diterjemahkan,minor,review,kata Inggris tertinggal; istilah baku: ulasan
+26,Baseline,Gaya,minor,Aku,kurang sopan untuk layanan pelanggan
+27,Baseline,Tidak diterjemahkan,minor,Reviews,kata Inggris tertinggal; istilah baku: ulasan
+27,Fine-tuned,Tidak diterjemahkan,minor,Reviews,kata Inggris tertinggal; istilah baku: ulasan
+28,Baseline,Salah arti,major,permintaan kembali,return request = pengajuan pengembalian barang
+29,Baseline,Salah arti,major,Permintaan kembali,return request = pengajuan pengembalian barang
+29,Fine-tuned,Salah arti,major,Permintaan kembali,return request = pengajuan pengembalian barang
+30,Baseline,Tata bahasa & ejaan,minor,mengatakan,says diterjemahkan kaku
+30,Baseline,Gaya,minor,Aku,kurang sopan untuk layanan pelanggan
+30,Fine-tuned,Tata bahasa & ejaan,minor,mengatakan,says diterjemahkan kaku
+31,Baseline,Terminologi,minor,rekening virtual,istilah baku: virtual account
+31,Baseline,Gaya,minor,aku,kurang sopan untuk layanan pelanggan
+31,Fine-tuned,Gaya,minor,aku,kurang sopan untuk layanan pelanggan
+32,Baseline,Terminologi,minor,Pelayanan Pelanggan,istilah baku: layanan pelanggan
+32,Baseline,Salah arti,minor,tidak menjawab,has not answered = belum menjawab
+32,Fine-tuned,Salah arti,major,Pelayanan komunikasi,customer service = layanan pelanggan
+32,Fine-tuned,Salah arti,minor,tidak menjawab,has not answered = belum menjawab
+33,Baseline,Terminologi,minor,pelayanan pelanggan,istilah baku: layanan pelanggan
+33,Baseline,Gaya,minor,kau,kurang sopan untuk layanan pelanggan
+34,Baseline,Salah arti,major,surat perintah,warranty = garansi
+34,Baseline,Tata bahasa & ejaan,minor,datang dengan,come with diterjemahkan kaku
+34,Fine-tuned,Salah arti,major,surat perintah,warranty = garansi
+34,Fine-tuned,Tata bahasa & ejaan,minor,datang dengan,come with diterjemahkan kaku
+35,Baseline,Salah arti,major,Surat perintah,warranty = garansi
+35,Baseline,Salah arti,minor,menutupi,cover = mencakup
+35,Fine-tuned,Salah arti,major,minum,water damage = kerusakan akibat air
+35,Fine-tuned,Salah arti,minor,menutupi,cover = mencakup
+36,Baseline,Salah arti,minor,tertinggal,was left = ditinggalkan (sengaja)
+36,Baseline,Tata bahasa & ejaan,minor,paketnya,huruf kecil di awal kalimat
+36,Baseline,Gaya,minor,rumahku,kurang sopan untuk layanan pelanggan
+36,Fine-tuned,Salah arti,minor,tertinggal,was left = ditinggalkan (sengaja)
+36,Fine-tuned,Gaya,minor,rumahku,kurang sopan untuk layanan pelanggan
+37,Baseline,Gaya,minor,Aku … saya,campur aku dan saya
+37,Fine-tuned,Gaya,minor,Aku … saya,campur aku dan saya
+38,Baseline,Tata bahasa & ejaan,minor,memberitahu,ejaan baku: memberi tahu
+38,Fine-tuned,Tata bahasa & ejaan,minor,memberitahu,ejaan baku: memberi tahu
+39,Baseline,Tidak diterjemahkan,minor,Express,kata Inggris tertinggal; istilah baku: pengiriman ekspres
+39,Baseline,Tata bahasa & ejaan,major,pengiriman biaya lebih,"susunan rusak, makna jadi kabur"
+39,Fine-tuned,Tidak diterjemahkan,minor,Express,kata Inggris tertinggal; istilah baku: pengiriman ekspres
+39,Fine-tuned,Tata bahasa & ejaan,major,ongkir biaya lebih,"susunan rusak, makna jadi kabur"
